@@ -1,0 +1,1 @@
+Here you are going to find the contracts of the existents endpoints
